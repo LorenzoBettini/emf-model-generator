@@ -52,7 +52,7 @@
 
 		<maven.deploy.skip>false</maven.deploy.skip>
 		<maven-javadoc-plugin-version>3.12.0</maven-javadoc-plugin-version>
-		<maven-source-plugin-version>3.4.0</maven-source-plugin-version>
+		<maven-source-plugin-version>3.5.0</maven-source-plugin-version>
 		<maven-gpg-plugin-version>3.2.8</maven-gpg-plugin-version>
 
 		<!--
@@ -129,11 +129,11 @@
 				</plugin>
 				<plugin>
 					<artifactId>maven-surefire-plugin</artifactId>
-					<version>3.6.1</version>
+					<version>3.7.0</version>
 				</plugin>
 				<plugin>
 					<artifactId>maven-surefire-report-plugin</artifactId>
-					<version>3.6.1</version>
+					<version>3.7.0</version>
 				</plugin>
 				<plugin>
 					<artifactId>maven-jar-plugin</artifactId>
@@ -161,7 +161,7 @@
 				</plugin>
 				<plugin>
 					<artifactId>maven-source-plugin</artifactId>
-					<version>3.4.0</version>
+					<version>3.5.0</version>
 				</plugin>
 				<plugin>
 					<groupId>org.apache.felix</groupId>
